@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://aphrojpanja109-stack.github.io/honney-app/sitemap.xml
