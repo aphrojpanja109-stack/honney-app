@@ -1,257 +1,354 @@
 {
-  "latestVersionCode": 1,
-  "latestVersionName": "1.0",
-  "minVersionCode": 1,
-  "forceUpdateAll": false,
-  "blockAll": false,
-  "proLockEnabled": true,
-  "blockMessage": "Naya HONNEY update aa gaya hai! Neeche button se naya APK download karein.",
-  "apkUrl": "",
-  "dailyNotice": "",
-  "upiId": "aphrojpanja109@okicici",
-  "proPrice": 49,
-  "tgBotToken": "",
-  "tgChatId": "9291306170",
-  "blockedDevices": [],
-  "proOverrides": {
-    "CC291C42": "CANCEL"
-  },
-  "users": {
-    "CC291C42": {
-      "date": "2026-11-24",
-      "days": 0,
-      "status": "CANCELLED",
-      "shotReq": false,
-      "planAmount": 0,
-      "planLabel": "0d",
-      "proStart": "--",
-      "proExpiry": "--",
-      "blockReason": ""
-    }
-  },
-  "requestShotDevices": [],
+  "_ping": 1,
   "activityLog": [
     {
-      "time": "26 Nov, 09:51 pm",
+      "time": "27 Dec, 05:12 am",
       "action": "Publish Live",
-      "detail": "v1 (Devices: 1)"
+      "detail": "v1 (Devices: 6)"
     },
     {
-      "time": "26 Nov, 03:49 pm",
       "action": "Publish Live",
-      "detail": "v1 (Devices: 1)"
+      "detail": "v1 (Devices: 6)",
+      "time": "27 Dec, 04:51 am"
     },
     {
-      "time": "26 Nov, 08:06 am",
-      "action": "Publish Live",
-      "detail": "v1 (Devices: 1)"
+      "action": "Trusted Device Updated",
+      "detail": "C7E1012F",
+      "time": "27 Dec, 04:51 am"
     },
     {
-      "time": "25 Nov, 04:41 am",
-      "action": "Publish Live",
-      "detail": "v1 (Devices: 1)"
+      "action": "2-Step Verification",
+      "detail": "Enabled (Password + OTP)",
+      "time": "27 Dec, 04:51 am"
     },
     {
-      "time": "25 Nov, 04:41 am",
+      "action": "Publish Live",
+      "detail": "v1 (Devices: 6)",
+      "time": "27 Dec, 04:50 am"
+    },
+    {
+      "action": "Publish Live",
+      "detail": "v1 (Devices: 6)",
+      "time": "27 Dec, 04:38 am"
+    },
+    {
+      "action": "Publish Live",
+      "detail": "v1 (Devices: 6)",
+      "time": "27 Dec, 04:38 am"
+    },
+    {
+      "action": "Publish Live",
+      "detail": "v1 (Devices: 6)",
+      "time": "27 Dec, 04:38 am"
+    },
+    {
+      "action": "Publish Live",
+      "detail": "v1 (Devices: 6)",
+      "time": "27 Dec, 04:38 am"
+    },
+    {
+      "action": "Publish Live",
+      "detail": "v1 (Devices: 6)",
+      "time": "27 Dec, 04:38 am"
+    },
+    {
+      "action": "Publish Live",
+      "detail": "v1 (Devices: 6)",
+      "time": "27 Dec, 04:33 am"
+    },
+    {
+      "action": "Publish Live",
+      "detail": "v1 (Devices: 6)",
+      "time": "27 Dec, 04:33 am"
+    },
+    {
+      "action": "Publish Live",
+      "detail": "v1 (Devices: 6)",
+      "time": "27 Dec, 04:33 am"
+    },
+    {
+      "action": "Publish Live",
+      "detail": "v1 (Devices: 6)",
+      "time": "27 Dec, 04:25 am"
+    },
+    {
+      "action": "Publish Live",
+      "detail": "v1 (Devices: 5)",
+      "time": "27 Dec, 04:13 am"
+    },
+    {
+      "action": "Publish Live",
+      "detail": "v1 (Devices: 5)",
+      "time": "27 Dec, 04:13 am"
+    },
+    {
+      "action": "Publish Live",
+      "detail": "v1 (Devices: 5)",
+      "time": "27 Dec, 04:12 am"
+    },
+    {
+      "action": "Publish Live",
+      "detail": "v1 (Devices: 5)",
+      "time": "27 Dec, 04:12 am"
+    },
+    {
+      "action": "Publish Live",
+      "detail": "v1 (Devices: 5)",
+      "time": "27 Dec, 04:04 am"
+    },
+    {
+      "action": "Publish Live",
+      "detail": "v1 (Devices: 5)",
+      "time": "27 Dec, 04:03 am"
+    },
+    {
+      "action": "Publish Live",
+      "detail": "v1 (Devices: 5)",
+      "time": "27 Dec, 04:01 am"
+    },
+    {
+      "action": "Publish Live",
+      "detail": "v1 (Devices: 5)",
+      "time": "27 Dec, 04:00 am"
+    },
+    {
+      "action": "Publish Live",
+      "detail": "v1 (Devices: 4)",
+      "time": "27 Dec, 01:30 am"
+    },
+    {
+      "action": "2-Step Verification",
+      "detail": "Enabled (Password + OTP)",
+      "time": "27 Dec, 01:28 am"
+    },
+    {
+      "action": "Trusted Device Updated",
+      "detail": "C7E1012F",
+      "time": "27 Dec, 01:28 am"
+    },
+    {
+      "action": "Publish Live",
+      "detail": "v1 (Devices: 4)",
+      "time": "27 Dec, 01:28 am"
+    },
+    {
+      "action": "Publish Live",
+      "detail": "v1 (Devices: 4)",
+      "time": "26 Dec, 06:30 pm"
+    },
+    {
+      "action": "Trusted Device Updated",
+      "detail": "C7E1012F",
+      "time": "26 Dec, 06:30 pm"
+    },
+    {
+      "action": "Publish Live",
+      "detail": "v1 (Devices: 4)",
+      "time": "26 Dec, 06:28 pm"
+    },
+    {
+      "action": "2-Step Verification",
+      "detail": "Enabled (Password + OTP)",
+      "time": "26 Dec, 06:28 pm"
+    },
+    {
+      "action": "OTP Mailer URL Saved",
+      "detail": "https://script.google.com/macros/s/AKfycbzU34VTg...",
+      "time": "26 Dec, 06:28 pm"
+    },
+    {
+      "action": "Publish Live",
+      "detail": "v1 (Devices: 4)",
+      "time": "26 Dec, 06:28 pm"
+    },
+    {
+      "action": "Publish Live",
+      "detail": "v1 (Devices: 3)",
+      "time": "26 Dec, 04:11 pm"
+    },
+    {
+      "action": "Publish Live",
+      "detail": "v1 (Devices: 2)",
+      "time": "23 Dec, 10:41 pm"
+    },
+    {
+      "action": "Publish Live",
+      "detail": "v1 (Devices: 2)",
+      "time": "23 Dec, 10:41 pm"
+    },
+    {
+      "action": "Publish Live",
+      "detail": "v1 (Devices: 2)",
+      "time": "23 Dec, 10:41 pm"
+    },
+    {
+      "action": "OTP Mailer URL Saved",
+      "detail": "https://script.google.com/macros/s/AKfycbzU34VTg...",
+      "time": "23 Dec, 10:41 pm"
+    },
+    {
+      "action": "Publish Live",
+      "detail": "v1 (Devices: 1)",
+      "time": "15 Dec, 10:11 pm"
+    },
+    {
+      "action": "Publish Live",
+      "detail": "v1 (Devices: 1)",
+      "time": "15 Dec, 10:11 pm"
+    },
+    {
       "action": "Cancel PRO (0d)",
-      "detail": "CC291C42"
-    },
-    {
-      "time": "25 Nov, 04:41 am",
-      "action": "Publish Live",
-      "detail": "v1 (Devices: 1)"
-    },
-    {
-      "time": "25 Nov, 04:41 am",
-      "action": "Confirm PRO",
-      "detail": "CC291C42"
-    },
-    {
-      "time": "25 Nov, 04:41 am",
-      "action": "Publish Live",
-      "detail": "v1 (Devices: 1)"
-    },
-    {
-      "time": "25 Nov, 04:29 am",
-      "action": "Publish Live",
-      "detail": "v1 (Devices: 1)"
-    },
-    {
-      "time": "25 Nov, 04:29 am",
-      "action": "Cancel PRO (0d)",
-      "detail": "CC291C42"
-    },
-    {
-      "time": "25 Nov, 04:28 am",
-      "action": "Publish Live",
-      "detail": "v1 (Devices: 1)"
-    },
-    {
-      "time": "25 Nov, 04:28 am",
-      "action": "Publish Live",
-      "detail": "v1 (Devices: 1)"
-    },
-    {
-      "time": "25 Nov, 04:28 am",
-      "action": "Publish Live",
-      "detail": "v1 (Devices: 1)"
-    },
-    {
-      "time": "25 Nov, 04:27 am",
-      "action": "Publish Live",
-      "detail": "v1 (Devices: 1)"
-    },
-    {
-      "time": "25 Nov, 03:54 am",
-      "action": "Publish Live",
-      "detail": "v1 (Devices: 1)"
-    },
-    {
-      "time": "25 Nov, 03:53 am",
-      "action": "Publish Live",
-      "detail": "v1 (Devices: 1)"
-    },
-    {
-      "time": "25 Nov, 03:52 am",
-      "action": "Clear Shot Req",
-      "detail": "CC291C42"
-    },
-    {
-      "time": "25 Nov, 03:51 am",
-      "action": "Unblock Device",
-      "detail": "CC291C42"
-    },
-    {
-      "time": "25 Nov, 03:51 am",
-      "action": "Unblock Device",
-      "detail": "CC291C42"
-    },
-    {
-      "time": "25 Nov, 03:51 am",
-      "action": "Unblock Device",
-      "detail": "CC291C42"
-    },
-    {
-      "time": "25 Nov, 03:50 am",
-      "action": "Confirm PRO",
-      "detail": "CC291C42 (1d / ₹49)"
-    },
-    {
-      "time": "25 Nov, 03:11 am",
-      "action": "Publish Live",
-      "detail": "v1 (Devices: 1)"
-    },
-    {
-      "time": "25 Nov, 03:11 am",
-      "action": "Confirm PRO",
-      "detail": "CC291C42 (30d / ₹49)"
-    },
-    {
-      "time": "25 Nov, 03:11 am",
-      "action": "Confirm PRO",
-      "detail": "CC291C42 (30d / ₹49)"
-    },
-    {
-      "time": "25 Nov, 03:11 am",
-      "action": "Confirm PRO",
-      "detail": "CC291C42 (30d / ₹49)"
-    },
-    {
-      "time": "25 Nov, 03:11 am",
-      "action": "Confirm PRO",
-      "detail": "CC291C42 (30d / ₹49)"
-    },
-    {
-      "time": "25 Nov, 03:11 am",
-      "action": "Unblock Device",
-      "detail": "CC291C42"
-    },
-    {
-      "time": "25 Nov, 03:11 am",
-      "action": "Confirm PRO",
-      "detail": "CC291C42 (30d / ₹49)"
-    },
-    {
-      "time": "25 Nov, 03:11 am",
-      "action": "Unblock Device",
-      "detail": "CC291C42"
-    },
-    {
-      "time": "25 Nov, 03:10 am",
-      "action": "Publish Live",
-      "detail": "v1 (Devices: 1)"
-    },
-    {
-      "time": "25 Nov, 03:10 am",
-      "action": "Unblock Device",
-      "detail": "CC291C42"
-    },
-    {
-      "time": "25 Nov, 03:10 am",
-      "action": "Unblock Device",
-      "detail": "CC291C42"
-    },
-    {
-      "time": "25 Nov, 01:58 am",
-      "action": "Publish Live",
-      "detail": "v1 (Devices: 1)"
-    },
-    {
-      "time": "25 Nov, 01:56 am",
-      "action": "Confirm PRO",
-      "detail": "CC291C42 (30d / ₹49)"
-    },
-    {
-      "time": "25 Nov, 01:56 am",
-      "action": "Confirm PRO",
-      "detail": "CC291C42 (30d / ₹49)"
-    },
-    {
-      "time": "25 Nov, 01:56 am",
-      "action": "Confirm PRO",
-      "detail": "CC291C42 (30d / ₹49)"
-    },
-    {
-      "time": "25 Nov, 01:56 am",
-      "action": "Confirm PRO",
-      "detail": "CC291C42 (30d / ₹49)"
-    },
-    {
-      "time": "25 Nov, 01:56 am",
-      "action": "Confirm PRO",
-      "detail": "CC291C42 (30d / ₹49)"
-    },
-    {
-      "time": "25 Nov, 01:56 am",
-      "action": "Confirm PRO",
-      "detail": "CC291C42 (30d / ₹49)"
-    },
-    {
-      "time": "25 Nov, 01:56 am",
-      "action": "Confirm PRO",
-      "detail": "CC291C42 (30d / ₹49)"
+      "detail": "CC291C42",
+      "time": "15 Dec, 10:11 pm"
     }
   ],
-  "noticeEnabled": true,
-  "noticeTarget": "all",
-  "maintenanceMode": false,
-  "plans": {
-    "p1": 49,
-    "p3": 129,
-    "p6": 229,
-    "p12": 339
+  "apkUrl": "",
+  "blockAll": false,
+  "blockMessage": "Naya HONNEY update aa gaya hai! Neeche button se naya APK download karein.",
+  "cancelAt": {
+    "CC291C42": 1797352883694
   },
+  "dailyNotice": "",
   "features": {
     "battery": true,
     "smart": true,
     "honey": true,
     "ocr": true
   },
-  "blockReasons": {},
-  "pluginUrl": "",
+  "forceUpdateAll": false,
+  "latestVersionCode": 1,
+  "latestVersionName": "1.0",
+  "maintenanceMode": false,
+  "minVersionCode": 1,
+  "noticeEnabled": true,
+  "noticeTarget": "all",
+  "otpMailerUrl": "https://script.google.com/macros/s/AKfycbzU34VTg8WSncHkM5BjgI2dcpRcnfWhG6n90sVNFeZlDFMMgExHmoN7liy8aE_xcOSm5g/exec",
   "penalties": {
     "c2": 3,
     "c3": 15,
     "c4": 30
+  },
+  "penaltyUntil": {
+    "CC291C42": 1797612083694
+  },
+  "plans": {
+    "p1": 49,
+    "p3": 129,
+    "p6": 229,
+    "p12": 339
+  },
+  "pluginUrl": "https://github.com/aphrojpanja109-stack/honney-app/releases/download/unified-plugin-v2.0/HONNEY_AUTOTAP_PLUGIN.apk",
+  "proLockEnabled": true,
+  "proOverrides": {
+    "CC291C42": "CANCEL"
+  },
+  "proPrice": 49,
+  "tgBotToken": "9211969685:AAEksLWuXwiuxCpbrMWkBUqr7souPsX8Ql4",
+  "tgChatId": "9291306170",
+  "upiId": "aphrojpanja109@okicici",
+  "users": {
+    "30C0F002-D073-48CF-BEA5-1CCEB101344B": {
+      "subscription": {
+        "daysAdded": 90,
+        "expiryTimestamp": 1806065622097,
+        "isPremium": true,
+        "planAmount": 129,
+        "updatedAt": "2026-12-26T12:53:42.097Z"
+      }
+    },
+    "7984900972": {
+      "subscription": {
+        "daysAdded": 90,
+        "expiryTimestamp": 1806059501629,
+        "isPremium": true,
+        "planAmount": 129,
+        "updatedAt": "2026-12-26T11:11:41.629Z"
+      }
+    },
+    "C7E1012F": {
+      "date": "2026-12-26",
+      "email": "",
+      "expires_at": 1806063440764,
+      "isCashfreeSub": true,
+      "lastLogin": "27 Dec 2026, 04:15 am",
+      "mobile": "7984900972",
+      "model": "Mozilla/5.0 (Linux; Android 17; CPH2781 ",
+      "name": "User 0972",
+      "orderId": "CFPay_honney129_a69e_1798286481709",
+      "planAmount": 129,
+      "proExpiry": "2027-03-26",
+      "proExpiryFull": "26 Mar 2027, 05:47 pm",
+      "proStart": 1798287440764,
+      "status": "PRO",
+      "upiTxnId": "CFPay_honney129_a69e_1798286481709",
+      "subPhone": "7984900972",
+      "boundDeviceId": "C7E1012F"
+    },
+    "CC291C42": {
+      "androidVer": "Android 17",
+      "appVer": "v1",
+      "blockReason": "",
+      "cancelCount": 2,
+      "date": "2026-11-27",
+      "days": 537,
+      "deviceId": "CC291C42",
+      "email": "aphrojpanja109@gmail.com",
+      "googleTxnId": "CICAgNj9htCZSA",
+      "lastLogin": "2026-11-27 07:50",
+      "lastPaidAt": 1795764837350,
+      "loginCount": 1,
+      "mobile": "aphrojpanja109@gmail.com",
+      "model": "OPPO CPH2781",
+      "name": "Aphrojpanja109",
+      "penaltyDays": 3,
+      "plan": "FREE",
+      "planAmount": 500,
+      "planLabel": "537d",
+      "proExpiry": "2028-05-17",
+      "proStart": "2026-11-27",
+      "regDate": "2026-11-27",
+      "shotReq": false,
+      "status": "PRO",
+      "upiTxnId": "617867967673"
+    },
+    "EC961956": {
+      "date": "2026-12-20",
+      "days": 780,
+      "deviceId": "EC961956",
+      "email": "aphrojpanja109@gmail.com",
+      "googleTxnId": "CICAgIS4ju2ARA",
+      "lastPaidAt": 1797775728003,
+      "mobile": "aphrojpanja109@gmail.com",
+      "name": "Aphrojpanja109",
+      "planAmount": 726,
+      "planLabel": "780d",
+      "proExpiry": "2029-02-07",
+      "proStart": "2026-12-20",
+      "status": "PRO",
+      "upiTxnId": "211400444645"
+    },
+    "SUB-7984900972": {
+      "boundDeviceId": "",
+      "email": "",
+      "isCashfreeSub": true,
+      "lastLogin": 1798287440764,
+      "mobile": "7984900972",
+      "model": "Not Activated Yet",
+      "name": "Cashfree • 7984900972",
+      "planAmount": 129,
+      "proExpiry": "2027-03-26",
+      "proExpiryFull": "26 Mar 2027, 05:47 pm",
+      "proStart": 1798287440764,
+      "status": "BLOCKED",
+      "subPhone": "7984900972",
+      "upiTxnId": "CFPay_honney129_a69e_1798286481709",
+      "blockReason": "Duplicate Txn ID Fraud (Same as C7E1012F)"
+    }
+  },
+  "blockedDevices": [
+    "SUB-7984900972"
+  ],
+  "blockReasons": {
+    "SUB-7984900972": "Duplicate Txn ID Fraud (Same as C7E1012F)"
   }
 }
